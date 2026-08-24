@@ -1,0 +1,4 @@
+2026-03-25 06:30:03,113 - SimpleLinkedInWatcher - INFO - LinkedIn folders: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\Social_Media\LinkedIn\Scheduled
+2026-03-25 06:30:03,115 - SimpleLinkedInWatcher - INFO - Starting SimpleLinkedInWatcher
+2026-03-25 06:30:03,115 - SimpleLinkedInWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-25 06:30:03,116 - SimpleLinkedInWatcher - INFO - Check interval: 300 seconds

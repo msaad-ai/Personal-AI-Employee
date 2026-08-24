@@ -1,0 +1,22 @@
+{
+  "name": "ai-employee-email-mcp",
+  "version": "1.0.0",
+  "description": "Email MCP Server for AI Employee",
+  "type": "module",
+  "main": "email_mcp_server.js",
+  "scripts": {
+    "start": "node email_mcp_server.js",
+    "test": "node email_mcp_server.js --test"
+  },
+  "keywords": [
+    "email",
+    "mcp",
+    "gmail",
+    "ai-employee"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "googleapis": "^140.0.0"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "main": {
+    "id": "d6387480de017c7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ec434247ec3feb4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7f311b353ed2dd1c",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3baf789893410263",
+    "type": "split",
+    "children": [
+      {
+        "id": "62d19a7434fbcdf1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f3e456d26ef76bbf",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "88403f10952b0e7e",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8000653a7dee4c85",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "b66c6e2637ab355f",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab8f7b475ec3e172",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "02520d908f9074ae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Company_Handbook.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Company_Handbook"
+            }
+          },
+          {
+            "id": "7b726e92df80e106",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Company_Handbook.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Company_Handbook"
+            }
+          },
+          {
+            "id": "e95867dc163f3689",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "bd29589203f980ef",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "ed2732b9bb409ad4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Company_Handbook.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Company_Handbook"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "f3e456d26ef76bbf",
+  "lastOpenFiles": [
+    "Done/EMAIL_20260326_063453_1 new Artificial Intelligence Specialist openings .md",
+    "Done/EMAIL_20260326_063452_Ali accepted your invitation explore their networ.md",
+    "Done/EMAIL_20260326_063451_Job hiring.md",
+    "Done/EMAIL_20260326_063454_You have 1 new invitation.md",
+    "Done/EMAIL_20260326_063453_Your puzzle Saad .md",
+    "Done/EMAIL_20260326_063453_Congratulations on your first post  AI Employee .md",
+    "Done/EMAIL_20260326_063452_Tracy Brinkmann commented on your post.md",
+    "Done/EMAIL_20260326_063452_Mansi Jamwal and others share their thoughts on Li.md",
+    "Logs/email/email_log_2026-03-26.json",
+    "Needs_Action/Email/EMAIL_20260326_063454_ABDUL accepted your invitation explore their netw.md",
+    "Needs_Action/Email/EMAIL_20260326_063454_You have 1 new invitation.md",
+    "Needs_Action/Email/EMAIL_20260326_063453_Your puzzle Saad .md",
+    "Needs_Action/Email/EMAIL_20260326_063453_1 new Artificial Intelligence Specialist openings .md",
+    "Needs_Action/Email/EMAIL_20260326_063453_Congratulations on your first post  AI Employee .md",
+    "Needs_Action/Email/EMAIL_20260326_063452_Mansi Jamwal and others share their thoughts on Li.md",
+    "Needs_Action/Email/EMAIL_20260326_063452_Tracy Brinkmann commented on your post.md",
+    "Needs_Action/Email/EMAIL_20260326_063452_Ali accepted your invitation explore their networ.md",
+    "Needs_Action/Email/EMAIL_20260326_063451_Job hiring.md",
+    "token.json",
+    "Logs/GmailWatcher_2026-03-26.log",
+    "Logs/email",
+    "skills/email_auto_handler.py",
+    "Done/LINKEDIN_POST_20260325_072154.md",
+    "Approved/LINKEDIN_POST_20260325_072154.md",
+    "Approved/LINKEDIN_POST_20260325_072154.md",
+    "skills/linkedin_auto_poster_real.py",
+    "skills/linkedin_poster_practical.py",
+    "skills/linkedin_auto_poster_final.py",
+    "Approved/LINKEDIN_POST_20260325_072154 1.md",
+    "Pending_Approval/LINKEDIN_POST_20260325_072154 1.md",
+    "Approved/LINKEDIN_IDEA_AI_LAUNCH.md",
+    "Logs/linkedin/post_log_2026-03-25.json",
+    "Logs/linkedin/last_post_content.txt",
+    "Pending_Approval/LINKEDIN_POST_20260325_072506.md",
+    "Approved/LINKEDIN_POST_20260325_072506.md",
+    "Needs_Action/LINKEDIN_IDEA_AI_LAUNCH.md"
+  ]
+}

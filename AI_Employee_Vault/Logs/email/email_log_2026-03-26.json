@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2026-03-26T06:34:58.456115",
+    "file": "EMAIL_20260326_063451_Job hiring.md",
+    "to": "saadiikhan276@gmail.com",
+    "subject": "Job hiring",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:00.275723",
+    "file": "EMAIL_20260326_063452_Ali accepted your invitation explore their networ.md",
+    "to": "invitations@linkedin.com",
+    "subject": "Ali accepted your invitation, explore their network",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:01.957154",
+    "file": "EMAIL_20260326_063452_Mansi Jamwal and others share their thoughts on Li.md",
+    "to": "updates-noreply@linkedin.com",
+    "subject": "Mansi Jamwal and others share their thoughts on LinkedIn",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:03.419912",
+    "file": "EMAIL_20260326_063452_Tracy Brinkmann commented on your post.md",
+    "to": "messages-noreply@linkedin.com",
+    "subject": "Tracy Brinkmann commented on your post.",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:04.836392",
+    "file": "EMAIL_20260326_063453_1 new Artificial Intelligence Specialist openings .md",
+    "to": "messages-noreply@linkedin.com",
+    "subject": "1 new Artificial Intelligence Specialist openings at Recruitzz",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:06.608942",
+    "file": "EMAIL_20260326_063453_Congratulations on your first post  AI Employee .md",
+    "to": "notifications-noreply@linkedin.com",
+    "subject": "Congratulations on your first post: \ud83d\ude80 AI Employee System Launch",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:08.515627",
+    "file": "EMAIL_20260326_063453_Your puzzle Saad .md",
+    "to": "messages-noreply@linkedin.com",
+    "subject": "Your puzzle, Saad \ud83c\udfc6",
+    "success": true
+  },
+  {
+    "timestamp": "2026-03-26T06:35:10.053590",
+    "file": "EMAIL_20260326_063454_You have 1 new invitation.md",
+    "to": "notifications-noreply@linkedin.com",
+    "subject": "You have 1 new invitation",
+    "success": true
+  }
+]

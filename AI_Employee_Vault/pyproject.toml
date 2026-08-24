@@ -1,0 +1,18 @@
+[project]
+name = "ai-employee-watchers"
+version = "0.1.0"
+description = "AI Employee Watchers for Gmail, LinkedIn, and File System monitoring"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "watchdog>=6.0.0",
+    "google-api-python-client>=2.100.0",
+    "google-auth-httplib2>=0.1.1",
+    "google-auth-oauthlib>=1.1.0",
+    "playwright>=1.40.0",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+]
+
+[tool.setuptools]
+py-modules = ["gmail_watcher", "linkedin_watcher", "filesystem_watcher", "base_watcher", "orchestrator", "simple_orchestrator", "send_approved_email", "auto_reply"]

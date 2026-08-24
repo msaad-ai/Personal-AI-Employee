@@ -1,0 +1,65 @@
+2026-03-20 03:32:44,409 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 03:32:44,411 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 03:35:04,114 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 03:35:30,173 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-20 03:35:30,233 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-20 03:35:30,233 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-20 03:35:30,234 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-20 03:35:31,689 - GmailWatcher - INFO - Found 2 new items
+2026-03-20 03:35:32,071 - GmailWatcher - INFO - Created action file: EMAIL_20260320_033532_Greetings.md
+2026-03-20 03:35:32,072 - GmailWatcher - INFO - Created action file: EMAIL_20260320_033532_Greetings.md
+2026-03-20 03:35:32,417 - GmailWatcher - INFO - Created action file: EMAIL_20260320_033532_Youre now open to work - we can help you get noti.md
+2026-03-20 03:35:32,418 - GmailWatcher - INFO - Created action file: EMAIL_20260320_033532_Youre now open to work - we can help you get noti.md
+2026-03-20 03:39:48,650 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 03:39:48,653 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 03:43:54,797 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 03:44:36,574 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-20 03:44:36,609 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-20 03:44:36,610 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-20 03:44:36,610 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-20 03:44:38,145 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 03:44:38,483 - GmailWatcher - INFO - Created action file: EMAIL_20260320_034438_Security alert.md
+2026-03-20 03:44:38,484 - GmailWatcher - INFO - Created action file: EMAIL_20260320_034438_Security alert.md
+2026-03-20 03:50:39,367 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 03:50:40,040 - GmailWatcher - INFO - Created action file: EMAIL_20260320_035040_Usama accepted your invitation explore their netw.md
+2026-03-20 03:50:40,042 - GmailWatcher - INFO - Created action file: EMAIL_20260320_035040_Usama accepted your invitation explore their netw.md
+2026-03-20 04:39:01,032 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 04:39:01,034 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 06:14:53,643 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 06:14:53,646 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 06:15:16,979 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-20 06:15:17,007 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-20 06:15:17,008 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-20 06:15:17,008 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-20 06:15:18,683 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 06:15:18,972 - GmailWatcher - INFO - Created action file: EMAIL_20260320_061518_Greeting.md
+2026-03-20 06:15:18,973 - GmailWatcher - INFO - Created action file: EMAIL_20260320_061518_Greeting.md
+2026-03-20 06:17:19,263 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 06:17:19,862 - GmailWatcher - INFO - Created action file: EMAIL_20260320_061719_Greeting.md
+2026-03-20 06:17:19,871 - GmailWatcher - INFO - Created action file: EMAIL_20260320_061719_Greeting.md
+2026-03-20 06:23:20,779 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 06:23:21,098 - GmailWatcher - INFO - Created action file: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+2026-03-20 06:23:21,100 - GmailWatcher - INFO - Created action file: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+2026-03-20 06:25:21,467 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 06:25:21,764 - GmailWatcher - INFO - Created action file: EMAIL_20260320_062521_Re Greeting.md
+2026-03-20 06:25:21,767 - GmailWatcher - INFO - Created action file: EMAIL_20260320_062521_Re Greeting.md
+2026-03-20 07:19:01,088 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 07:19:01,092 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 07:19:16,563 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-20 07:19:16,613 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-20 07:19:16,614 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-20 07:19:16,614 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-20 07:19:18,063 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 07:19:18,349 - GmailWatcher - INFO - Created action file: EMAIL_20260320_071918_Job.md
+2026-03-20 07:19:18,350 - GmailWatcher - INFO - Created action file: EMAIL_20260320_071918_Job.md
+2026-03-20 07:30:42,863 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 07:30:42,865 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-20 07:31:01,861 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-20 07:31:01,905 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-20 07:31:01,906 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-20 07:31:01,906 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-20 07:31:03,663 - GmailWatcher - INFO - Found 1 new items
+2026-03-20 07:31:05,029 - GmailWatcher - INFO - Created action file: EMAIL_20260320_073105_Re Job.md
+2026-03-20 07:31:05,033 - GmailWatcher - INFO - Created action file: EMAIL_20260320_073105_Re Job.md
+2026-03-20 07:31:14,195 - GmailWatcher - ERROR - Error loading token: invalid load key, '{'.
+2026-03-20 07:31:14,197 - GmailWatcher - INFO - Starting OAuth2 flow...

@@ -1,0 +1,594 @@
+[2026-03-20 03:31:58] ============================================================
+[2026-03-20 03:31:58] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 03:31:58] ============================================================
+[2026-03-20 03:31:58] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 03:31:58] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 03:31:58] ⚡ Auto-processing: ENABLED
+[2026-03-20 03:31:58] 📧 Gmail Watcher: Ready
+[2026-03-20 03:31:58] 💼 LinkedIn Watcher: Ready
+[2026-03-20 03:31:58] 📁 File Watcher: Ready
+[2026-03-20 03:31:58] Press Ctrl+C to stop
+[2026-03-20 03:31:58] ============================================================
+[2026-03-20 03:31:58] 🚀 Starting All Watchers...
+[2026-03-20 03:31:58] 📁 Starting File System Watcher...
+[2026-03-20 03:31:58] 📧 Starting Gmail Watcher...
+[2026-03-20 03:31:58] 💼 Starting LinkedIn Watcher...
+[2026-03-20 03:31:58] ✅ 3 watchers started
+[2026-03-20 03:32:31] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 03:32:31] Stopping File System Watcher...
+[2026-03-20 03:32:31] Stopping Gmail Watcher...
+[2026-03-20 03:32:31] Stopping LinkedIn Watcher...
+[2026-03-20 04:21:19] ============================================================
+[2026-03-20 04:21:19] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 04:21:19] ============================================================
+[2026-03-20 04:21:19] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 04:21:19] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 04:21:19] ⚡ Auto-processing: ENABLED
+[2026-03-20 04:21:19] 📧 Gmail Watcher: Ready
+[2026-03-20 04:21:19] 💼 LinkedIn Watcher: Ready
+[2026-03-20 04:21:19] 📁 File Watcher: Ready
+[2026-03-20 04:21:19] Press Ctrl+C to stop
+[2026-03-20 04:21:19] ============================================================
+[2026-03-20 04:21:19] 🚀 Starting All Watchers...
+[2026-03-20 04:21:19] 📁 Starting File System Watcher...
+[2026-03-20 04:21:19] 📧 Starting Gmail Watcher...
+[2026-03-20 04:21:19] 💼 Starting LinkedIn Watcher...
+[2026-03-20 04:21:19] ✅ 3 watchers started
+[2026-03-20 04:21:22] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:22] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:23] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:23] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:23] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:23] 📊 Dashboard updated
+[2026-03-20 04:21:28] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:28] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:28] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:28] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:28] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:28] 📊 Dashboard updated
+[2026-03-20 04:21:33] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:33] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:33] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:34] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:34] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:34] 📊 Dashboard updated
+[2026-03-20 04:21:39] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:39] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:39] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:39] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:39] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:39] 📊 Dashboard updated
+[2026-03-20 04:21:44] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:44] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:44] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:44] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:44] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:44] 📊 Dashboard updated
+[2026-03-20 04:21:49] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:49] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:49] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:49] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:49] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:49] 📊 Dashboard updated
+[2026-03-20 04:21:54] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:54] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:54] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:54] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:54] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:54] 📊 Dashboard updated
+[2026-03-20 04:21:59] 📋 Found 1 approved action(s)
+[2026-03-20 04:21:59] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:59] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:21:59] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:21:59] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:21:59] 📊 Dashboard updated
+[2026-03-20 04:22:04] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:04] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:04] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:04] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:04] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:04] 📊 Dashboard updated
+[2026-03-20 04:22:09] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:09] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:09] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:09] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:09] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:09] 📊 Dashboard updated
+[2026-03-20 04:22:14] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:14] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:14] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:14] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:14] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:14] 📊 Dashboard updated
+[2026-03-20 04:22:19] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:19] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:19] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:19] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:19] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:19] 📊 Dashboard updated
+[2026-03-20 04:22:24] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:24] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:24] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:24] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:24] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:24] 📊 Dashboard updated
+[2026-03-20 04:22:29] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:29] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:29] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:29] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:29] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:29] 📊 Dashboard updated
+[2026-03-20 04:22:34] 📋 Found 1 approved action(s)
+[2026-03-20 04:22:34] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:34] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 04:22:34] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 04:22:34] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 04:22:34] 📊 Dashboard updated
+[2026-03-20 04:22:38] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 04:22:38] Stopping File System Watcher...
+[2026-03-20 04:22:38] Stopping Gmail Watcher...
+[2026-03-20 04:22:38] Stopping LinkedIn Watcher...
+[2026-03-20 04:33:52] ============================================================
+[2026-03-20 04:33:52] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 04:33:52] ============================================================
+[2026-03-20 04:33:52] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 04:33:52] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 04:33:52] ⚡ Auto-processing: ENABLED
+[2026-03-20 04:33:52] 📧 Gmail Watcher: Ready
+[2026-03-20 04:33:52] 💼 LinkedIn Watcher: Ready
+[2026-03-20 04:33:52] 📁 File Watcher: Ready
+[2026-03-20 04:33:52] Press Ctrl+C to stop
+[2026-03-20 04:33:52] ============================================================
+[2026-03-20 04:33:52] 🚀 Starting All Watchers...
+[2026-03-20 04:33:52] 📁 Starting File System Watcher...
+[2026-03-20 04:33:52] 📧 Starting Gmail Watcher...
+[2026-03-20 04:33:52] 💼 Starting LinkedIn Watcher...
+[2026-03-20 04:33:52] ✅ 3 watchers started
+[2026-03-20 04:35:47] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 04:35:47] Stopping File System Watcher...
+[2026-03-20 04:35:47] Stopping Gmail Watcher...
+[2026-03-20 04:35:47] Stopping LinkedIn Watcher...
+[2026-03-20 04:35:58] ============================================================
+[2026-03-20 04:35:58] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 04:35:58] ============================================================
+[2026-03-20 04:35:58] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 04:35:58] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 04:35:58] ⚡ Auto-processing: ENABLED
+[2026-03-20 04:35:58] 📧 Gmail Watcher: Ready
+[2026-03-20 04:35:58] 💼 LinkedIn Watcher: Ready
+[2026-03-20 04:35:58] 📁 File Watcher: Ready
+[2026-03-20 04:35:58] Press Ctrl+C to stop
+[2026-03-20 04:35:58] ============================================================
+[2026-03-20 04:35:58] 🚀 Starting All Watchers...
+[2026-03-20 04:35:58] 📁 Starting File System Watcher...
+[2026-03-20 04:35:58] 📧 Starting Gmail Watcher...
+[2026-03-20 04:35:58] 💼 Starting LinkedIn Watcher...
+[2026-03-20 04:35:58] ✅ 3 watchers started
+[2026-03-20 04:41:07] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 04:41:07] Stopping File System Watcher...
+[2026-03-20 04:41:07] Stopping Gmail Watcher...
+[2026-03-20 04:41:07] Stopping LinkedIn Watcher...
+[2026-03-20 04:41:11] ============================================================
+[2026-03-20 04:41:11] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 04:41:11] ============================================================
+[2026-03-20 04:41:11] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 04:41:11] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 04:41:11] ⚡ Auto-processing: ENABLED
+[2026-03-20 04:41:11] 📧 Gmail Watcher: Ready
+[2026-03-20 04:41:11] 💼 LinkedIn Watcher: Ready
+[2026-03-20 04:41:11] 📁 File Watcher: Ready
+[2026-03-20 04:41:11] Press Ctrl+C to stop
+[2026-03-20 04:41:11] ============================================================
+[2026-03-20 04:41:11] 🚀 Starting All Watchers...
+[2026-03-20 04:41:11] 📁 Starting File System Watcher...
+[2026-03-20 04:41:11] ⚠️  Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 04:41:11] 💼 Starting LinkedIn Watcher...
+[2026-03-20 04:41:11] ✅ 2 watchers started
+[2026-03-20 05:22:57] ============================================================
+[2026-03-20 05:22:57] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 05:22:57] ============================================================
+[2026-03-20 05:22:57] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 05:22:57] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 05:22:57] ⚡ Auto-processing: ENABLED
+[2026-03-20 05:22:57] 📧 Gmail Watcher: Ready
+[2026-03-20 05:22:57] 💼 LinkedIn Watcher: Ready
+[2026-03-20 05:22:57] 📁 File Watcher: Ready
+[2026-03-20 05:22:57] Press Ctrl+C to stop
+[2026-03-20 05:22:57] ============================================================
+[2026-03-20 05:22:57] 🚀 Starting All Watchers...
+[2026-03-20 05:22:57] 📁 Starting File System Watcher...
+[2026-03-20 05:22:57] 📧 Starting Gmail Watcher...
+[2026-03-20 05:22:57] 💼 Starting LinkedIn Watcher...
+[2026-03-20 05:22:57] ✅ 3 watchers started
+[2026-03-20 05:23:00] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:00] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:00] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:01] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:01] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:01] 📊 Dashboard updated
+[2026-03-20 05:23:06] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:06] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:06] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:06] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:06] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:06] 📊 Dashboard updated
+[2026-03-20 05:23:11] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:11] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:11] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:11] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:11] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:11] 📊 Dashboard updated
+[2026-03-20 05:23:16] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:16] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:16] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:16] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:16] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:16] 📊 Dashboard updated
+[2026-03-20 05:23:21] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:21] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:21] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:21] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:21] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:21] 📊 Dashboard updated
+[2026-03-20 05:23:26] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:26] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:26] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:26] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:26] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:26] 📊 Dashboard updated
+[2026-03-20 05:23:31] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:31] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:31] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:31] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:31] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:31] 📊 Dashboard updated
+[2026-03-20 05:23:36] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:36] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:36] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:36] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:36] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:36] 📊 Dashboard updated
+[2026-03-20 05:23:41] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:41] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:41] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:41] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:41] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:41] 📊 Dashboard updated
+[2026-03-20 05:23:46] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:46] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:46] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:46] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:46] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:46] 📊 Dashboard updated
+[2026-03-20 05:23:51] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:51] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:51] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:51] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:51] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:51] 📊 Dashboard updated
+[2026-03-20 05:23:56] 📋 Found 1 approved action(s)
+[2026-03-20 05:23:56] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:56] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:23:57] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:23:57] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:23:57] 📊 Dashboard updated
+[2026-03-20 05:24:02] 📋 Found 1 approved action(s)
+[2026-03-20 05:24:02] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:24:02] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:24:02] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:24:02] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:24:02] 📊 Dashboard updated
+[2026-03-20 05:24:07] 📋 Found 1 approved action(s)
+[2026-03-20 05:24:07] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:24:07] 📡 Calling Email MCP Server at http://localhost:3000/send
+[2026-03-20 05:24:07] ❌ MCP returned error: Cannot read properties of undefined (reading '0')
+[2026-03-20 05:24:07] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:24:07] 📊 Dashboard updated
+[2026-03-20 05:24:08] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 05:24:08] Stopping File System Watcher...
+[2026-03-20 05:24:08] Stopping Gmail Watcher...
+[2026-03-20 05:24:08] Stopping LinkedIn Watcher...
+[2026-03-20 05:26:38] ============================================================
+[2026-03-20 05:26:38] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 05:26:38] ============================================================
+[2026-03-20 05:26:38] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 05:26:38] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 05:26:38] ⚡ Auto-processing: ENABLED
+[2026-03-20 05:26:38] 📧 Gmail Watcher: Ready
+[2026-03-20 05:26:38] 💼 LinkedIn Watcher: Ready
+[2026-03-20 05:26:38] 📁 File Watcher: Ready
+[2026-03-20 05:26:38] Press Ctrl+C to stop
+[2026-03-20 05:26:38] ============================================================
+[2026-03-20 05:26:38] 🚀 Starting All Watchers...
+[2026-03-20 05:26:38] 📁 Starting File System Watcher...
+[2026-03-20 05:26:39] 📧 Starting Gmail Watcher...
+[2026-03-20 05:26:39] 💼 Starting LinkedIn Watcher...
+[2026-03-20 05:26:39] ✅ 3 watchers started
+[2026-03-20 05:26:41] 📋 Found 1 approved action(s)
+[2026-03-20 05:26:41] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:41] 📧 Sending email via Python script...
+[2026-03-20 05:26:42] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:26:42] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:42] 📊 Dashboard updated
+[2026-03-20 05:26:47] 📋 Found 1 approved action(s)
+[2026-03-20 05:26:47] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:47] 📧 Sending email via Python script...
+[2026-03-20 05:26:48] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:26:48] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:48] 📊 Dashboard updated
+[2026-03-20 05:26:53] 📋 Found 1 approved action(s)
+[2026-03-20 05:26:53] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:53] 📧 Sending email via Python script...
+[2026-03-20 05:26:53] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:26:53] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:53] 📊 Dashboard updated
+[2026-03-20 05:26:58] 📋 Found 1 approved action(s)
+[2026-03-20 05:26:58] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:58] 📧 Sending email via Python script...
+[2026-03-20 05:26:59] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:26:59] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:26:59] 📊 Dashboard updated
+[2026-03-20 05:27:04] 📋 Found 1 approved action(s)
+[2026-03-20 05:27:04] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:04] 📧 Sending email via Python script...
+[2026-03-20 05:27:04] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:27:04] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:04] 📊 Dashboard updated
+[2026-03-20 05:27:09] 📋 Found 1 approved action(s)
+[2026-03-20 05:27:09] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:09] 📧 Sending email via Python script...
+[2026-03-20 05:27:11] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:27:11] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:11] 📊 Dashboard updated
+[2026-03-20 05:27:16] 📋 Found 1 approved action(s)
+[2026-03-20 05:27:16] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:16] 📧 Sending email via Python script...
+[2026-03-20 05:27:16] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:27:16] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:16] 📊 Dashboard updated
+[2026-03-20 05:27:21] 📋 Found 1 approved action(s)
+[2026-03-20 05:27:22] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:22] 📧 Sending email via Python script...
+[2026-03-20 05:27:22] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:27:22] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:22] 📊 Dashboard updated
+[2026-03-20 05:27:27] 📋 Found 1 approved action(s)
+[2026-03-20 05:27:27] 📧 Processing approved email: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:27] 📧 Sending email via Python script...
+[2026-03-20 05:27:28] ⚠️  Email send failed: Traceback (most recent call last):
+  File "C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault\send_approved_email.py", line 15, in <module>
+    from google.oauth2.credentials import Credential
+[2026-03-20 05:27:28] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_033532_Greetings.md
+[2026-03-20 05:27:28] 📊 Dashboard updated
+[2026-03-20 06:39:28] ============================================================
+[2026-03-20 06:39:28] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 06:39:28] ============================================================
+[2026-03-20 06:39:28] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 06:39:28] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 06:39:28] ⚡ Auto-processing: ENABLED
+[2026-03-20 06:39:28] 📧 Gmail Watcher: Ready
+[2026-03-20 06:39:28] 💼 LinkedIn Watcher: Ready
+[2026-03-20 06:39:28] 📁 File Watcher: Ready
+[2026-03-20 06:39:28] Press Ctrl+C to stop
+[2026-03-20 06:39:28] ============================================================
+[2026-03-20 06:39:28] 🚀 Starting All Watchers...
+[2026-03-20 06:39:28] 📁 Starting File System Watcher...
+[2026-03-20 06:39:28] 📧 Starting Gmail Watcher...
+[2026-03-20 06:39:28] 💼 Starting LinkedIn Watcher...
+[2026-03-20 06:39:28] ✅ 3 watchers started
+[2026-03-20 06:52:08] ============================================================
+[2026-03-20 06:52:08] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 06:52:08] ============================================================
+[2026-03-20 06:52:08] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 06:52:08] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 06:52:08] ⚡ Auto-processing: ENABLED
+[2026-03-20 06:52:08] 📧 Gmail Watcher: Ready
+[2026-03-20 06:52:08] 💼 LinkedIn Watcher: Ready
+[2026-03-20 06:52:08] 📁 File Watcher: Ready
+[2026-03-20 06:52:08] Press Ctrl+C to stop
+[2026-03-20 06:52:08] ============================================================
+[2026-03-20 06:52:08] 🚀 Starting All Watchers...
+[2026-03-20 06:52:08] 📁 Starting File System Watcher...
+[2026-03-20 06:52:08] 📧 Starting Gmail Watcher...
+[2026-03-20 06:52:08] 💼 Starting LinkedIn Watcher...
+[2026-03-20 06:52:08] ✅ 3 watchers started
+[2026-03-20 07:03:07] ============================================================
+[2026-03-20 07:03:07] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 07:03:07] ============================================================
+[2026-03-20 07:03:07] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 07:03:07] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 07:03:07] ⚡ Auto-processing: ENABLED
+[2026-03-20 07:03:07] 📧 Gmail Watcher: Ready
+[2026-03-20 07:03:07] 💼 LinkedIn Watcher: Ready
+[2026-03-20 07:03:07] 📁 File Watcher: Ready
+[2026-03-20 07:03:07] Press Ctrl+C to stop
+[2026-03-20 07:03:07] ============================================================
+[2026-03-20 07:03:07] 🚀 Starting All Watchers...
+[2026-03-20 07:03:07] 📁 Starting File System Watcher...
+[2026-03-20 07:03:07] 📧 Starting Gmail Watcher...
+[2026-03-20 07:03:07] 💼 Starting LinkedIn Watcher...
+[2026-03-20 07:03:07] ✅ 3 watchers started
+[2026-03-20 07:06:18] ============================================================
+[2026-03-20 07:06:18] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 07:06:18] ============================================================
+[2026-03-20 07:06:18] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 07:06:18] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 07:06:18] ⚡ Auto-processing: ENABLED
+[2026-03-20 07:06:18] 📧 Gmail Watcher: Ready
+[2026-03-20 07:06:18] 💼 LinkedIn Watcher: Ready
+[2026-03-20 07:06:18] 📁 File Watcher: Ready
+[2026-03-20 07:06:18] Press Ctrl+C to stop
+[2026-03-20 07:06:18] ============================================================
+[2026-03-20 07:06:18] 🚀 Starting All Watchers...
+[2026-03-20 07:06:18] 📁 Starting File System Watcher...
+[2026-03-20 07:06:18] 📧 Starting Gmail Watcher...
+[2026-03-20 07:06:18] 💼 Starting LinkedIn Watcher...
+[2026-03-20 07:06:18] ✅ 3 watchers started
+[2026-03-20 07:09:25] ============================================================
+[2026-03-20 07:11:01] ============================================================
+[2026-03-20 07:14:36] ============================================================
+[2026-03-20 07:14:36] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 07:14:36] ============================================================
+[2026-03-20 07:14:36] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 07:14:36] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 07:14:36] ⚡ Auto-processing: ENABLED
+[2026-03-20 07:14:36] 📧 Gmail Watcher: Ready
+[2026-03-20 07:14:36] 💼 LinkedIn Watcher: Ready
+[2026-03-20 07:14:36] 📁 File Watcher: Ready
+[2026-03-20 07:14:36] Press Ctrl+C to stop
+[2026-03-20 07:14:36] ============================================================
+[2026-03-20 07:14:36] 🚀 Starting All Watchers...
+[2026-03-20 07:14:36] 📁 Starting File System Watcher...
+[2026-03-20 07:14:36] 📧 Starting Gmail Watcher...
+[2026-03-20 07:14:36] 💼 Starting LinkedIn Watcher...
+[2026-03-20 07:14:36] ✅ 3 watchers started
+[2026-03-20 07:14:53] ============================================================
+[2026-03-20 07:14:53] 🤖 SIMPLE ORCHESTRATOR - STARTING
+[2026-03-20 07:14:53] ============================================================
+[2026-03-20 07:14:53] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 07:14:53] ⚡ Processing approved emails every 10 seconds
+[2026-03-20 07:14:53] Press Ctrl+C to stop
+[2026-03-20 07:14:53] ============================================================
+[2026-03-20 07:15:13] 
+⏹️  Stopped by user
+[2026-03-20 07:20:06] ============================================================
+[2026-03-20 07:20:06] 🤖 SIMPLE ORCHESTRATOR - STARTING
+[2026-03-20 07:20:06] ============================================================
+[2026-03-20 07:20:06] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 07:20:06] ⚡ Processing approved emails every 10 seconds
+[2026-03-20 07:20:06] Press Ctrl+C to stop
+[2026-03-20 07:20:06] ============================================================
+[2026-03-20 07:20:06] 📧 Found 1 approved email(s)
+[2026-03-20 07:20:06]    📤 Sending: EMAIL_20260320_071918_Job.md
+[2026-03-20 07:20:07]    ⚠️  Send failed - check manually
+[2026-03-20 07:20:17] 📧 Found 1 approved email(s)
+[2026-03-20 07:20:17]    📤 Sending: EMAIL_20260320_071918_Job.md
+[2026-03-20 07:20:19]    ⚠️  Send failed - check manually
+[2026-03-20 07:20:29] 📧 Found 1 approved email(s)
+[2026-03-20 07:20:29]    📤 Sending: EMAIL_20260320_071918_Job.md
+[2026-03-20 07:20:30]    ⚠️  Send failed - check manually
+[2026-03-20 07:20:40] 📧 Found 1 approved email(s)
+[2026-03-20 07:20:40]    📤 Sending: EMAIL_20260320_071918_Job.md
+[2026-03-20 07:20:42]    ⚠️  Send failed - check manually
+[2026-03-20 07:20:52] 📧 Found 1 approved email(s)
+[2026-03-20 07:20:52]    📤 Sending: EMAIL_20260320_071918_Job.md
+[2026-03-20 07:20:54]    ⚠️  Send failed - check manually
+[2026-03-20 08:12:31] ============================================================
+[2026-03-20 08:12:31] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 08:12:31] ============================================================
+[2026-03-20 08:12:31] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 08:12:31] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 08:12:31] ⚡ Auto-processing: ENABLED
+[2026-03-20 08:12:31] 📧 Gmail Watcher: Ready
+[2026-03-20 08:12:31] 💼 LinkedIn Watcher: Ready
+[2026-03-20 08:12:31] 📁 File Watcher: Ready
+[2026-03-20 08:12:31] Press Ctrl+C to stop
+[2026-03-20 08:12:31] ============================================================
+[2026-03-20 08:12:31] 🚀 Starting All Watchers...
+[2026-03-20 08:12:31] 📁 Starting File System Watcher...
+[2026-03-20 08:12:31] ⚠️  Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:12:31] 💼 Starting LinkedIn Watcher...
+[2026-03-20 08:12:31] ✅ 2 watchers started
+[2026-03-20 08:12:49] ============================================================
+[2026-03-20 08:12:49] 🤖 SIMPLE ORCHESTRATOR - STARTING
+[2026-03-20 08:12:49] ============================================================
+[2026-03-20 08:12:49] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 08:12:49] ⚡ Processing approved emails every 10 seconds
+[2026-03-20 08:12:49] Press Ctrl+C to stop
+[2026-03-20 08:12:49] ============================================================
+[2026-03-20 08:12:49] 📧 Found 3 approved email(s)
+[2026-03-20 08:12:49]    📤 Sending: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:12:50]    ⚠️  Send failed - check manually
+[2026-03-20 08:12:50]    📤 Sending: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:12:52]    ⚠️  Send failed - check manually
+[2026-03-20 08:12:52]    📤 Sending: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:12:53]    ⚠️  Send failed - check manually
+[2026-03-20 08:13:03] 📧 Found 3 approved email(s)
+[2026-03-20 08:13:03]    📤 Sending: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:13:05]    ⚠️  Send failed - check manually
+[2026-03-20 08:13:05]    📤 Sending: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:13:07]    ⚠️  Send failed - check manually
+[2026-03-20 08:13:07]    📤 Sending: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:13:09] 
+⏹️  Stopped by user
+[2026-03-20 08:14:39] ============================================================
+[2026-03-20 08:14:39] 🤖 AI EMPLOYEE ORCHESTRATOR - SILVER TIER
+[2026-03-20 08:14:39] ============================================================
+[2026-03-20 08:14:39] 📂 Vault: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+[2026-03-20 08:14:39] 📋 Monitoring: Needs_Action, Email, Social folders
+[2026-03-20 08:14:39] ⚡ Auto-processing: ENABLED
+[2026-03-20 08:14:39] 📧 Gmail Watcher: Ready
+[2026-03-20 08:14:39] 💼 LinkedIn Watcher: Ready
+[2026-03-20 08:14:39] 📁 File Watcher: Ready
+[2026-03-20 08:14:39] Press Ctrl+C to stop
+[2026-03-20 08:14:39] ============================================================
+[2026-03-20 08:14:39] 🚀 Starting All Watchers...
+[2026-03-20 08:14:39] 📁 Starting File System Watcher...
+[2026-03-20 08:14:39] ⚠️  Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:39] 💼 Starting LinkedIn Watcher...
+[2026-03-20 08:14:39] ✅ 2 watchers started
+[2026-03-20 08:14:42] 📋 Found 3 approved action(s)
+[2026-03-20 08:14:42] 📧 Processing approved email: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:42] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:42] 📧 Sending email via Python script...
+[2026-03-20 08:14:42]    File: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:42] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:42] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:42] 📧 Processing approved email: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:42] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:42] 📧 Sending email via Python script...
+[2026-03-20 08:14:42]    File: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:42] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:42] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:42] 📧 Processing approved email: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:42] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:42] 📧 Sending email via Python script...
+[2026-03-20 08:14:42]    File: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:42] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:42] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:42] 📊 Dashboard updated
+[2026-03-20 08:14:47] 📋 Found 3 approved action(s)
+[2026-03-20 08:14:47] 📧 Processing approved email: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:47] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:47] 📧 Sending email via Python script...
+[2026-03-20 08:14:47]    File: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:47] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:47] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_061719_Greeting.md
+[2026-03-20 08:14:47] 📧 Processing approved email: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:47] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:47] 📧 Sending email via Python script...
+[2026-03-20 08:14:47]    File: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:47] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:47] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_062321_Delivery Status Notification Failure.md
+[2026-03-20 08:14:47] 📧 Processing approved email: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:47] ✍️  Response draft found - sending manually...
+[2026-03-20 08:14:47] 📧 Sending email via Python script...
+[2026-03-20 08:14:47]    File: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:47] ❌ Gmail token not found. Run 'uv run python gmail_auth.py' first.
+[2026-03-20 08:14:47] ⚠️  Email MCP not available - manual send required for: EMAIL_20260320_073105_Re Job.md
+[2026-03-20 08:14:47] 📊 Dashboard updated
+[2026-03-20 08:14:50] 
+⏹️  Orchestrator stopped by user
+[2026-03-20 08:14:50] Stopping File System Watcher...
+[2026-03-20 08:14:50] Stopping LinkedIn Watcher...

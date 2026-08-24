@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir *)",
+      "Bash(mkdir *)",
+      "Bash(uv *)",
+      "Bash(timeout *)",
+      "Bash(powershell *)",
+      "Bash(.venv\\scripts\\activate)",
+      "Bash(python *)",
+      "Bash(taskkill *)",
+      "Bash(type *)",
+      "Bash(findstr *)"
+    ]
+  },
+  "$version": 3
+}

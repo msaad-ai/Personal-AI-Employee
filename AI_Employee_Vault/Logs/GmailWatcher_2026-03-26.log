@@ -1,0 +1,24 @@
+2026-03-26 06:34:31,622 - GmailWatcher - INFO - Starting OAuth2 flow...
+2026-03-26 06:34:49,561 - GmailWatcher - INFO - Authentication successful! Token saved.
+2026-03-26 06:34:49,693 - GmailWatcher - INFO - Starting GmailWatcher
+2026-03-26 06:34:49,693 - GmailWatcher - INFO - Monitoring vault at: C:\Users\kk\Desktop\Personal-AI-Employee\AI_Employee_Vault
+2026-03-26 06:34:49,694 - GmailWatcher - INFO - Check interval: 120 seconds
+2026-03-26 06:34:51,389 - GmailWatcher - INFO - Found 9 new items
+2026-03-26 06:34:51,592 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063451_Job hiring.md
+2026-03-26 06:34:51,595 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063451_Job hiring.md
+2026-03-26 06:34:52,051 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Ali accepted your invitation explore their networ.md
+2026-03-26 06:34:52,053 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Ali accepted your invitation explore their networ.md
+2026-03-26 06:34:52,305 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Tracy Brinkmann commented on your post.md
+2026-03-26 06:34:52,313 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Tracy Brinkmann commented on your post.md
+2026-03-26 06:34:52,605 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Mansi Jamwal and others share their thoughts on Li.md
+2026-03-26 06:34:52,639 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063452_Mansi Jamwal and others share their thoughts on Li.md
+2026-03-26 06:34:53,078 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_Congratulations on your first post  AI Employee .md
+2026-03-26 06:34:53,080 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_Congratulations on your first post  AI Employee .md
+2026-03-26 06:34:53,333 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_1 new Artificial Intelligence Specialist openings .md
+2026-03-26 06:34:53,390 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_1 new Artificial Intelligence Specialist openings .md
+2026-03-26 06:34:53,640 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_Your puzzle Saad .md
+2026-03-26 06:34:53,645 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063453_Your puzzle Saad .md
+2026-03-26 06:34:54,258 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063454_You have 1 new invitation.md
+2026-03-26 06:34:54,261 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063454_You have 1 new invitation.md
+2026-03-26 06:34:54,862 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063454_ABDUL accepted your invitation explore their netw.md
+2026-03-26 06:34:54,881 - GmailWatcher - INFO - Created action file: EMAIL_20260326_063454_ABDUL accepted your invitation explore their netw.md
